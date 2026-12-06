@@ -1,14 +1,5 @@
 [
   {
-    "title": "代C怪穩定不斷 僅部分地圖",
-    "server": "菇菇寶貝",
-    "category": "其他",
-    "bucket": "其他",
-    "completed_time": "11-03 05:04",
-    "price": "300",
-    "rate": null
-  },
-  {
     "title": "【神秘商人】寧靜 + 沉穩 + 阿克",
     "server": "菇菇寶貝",
     "category": "商城道具",
@@ -4498,5 +4489,14 @@
     "completed_time": "12-05 20:58",
     "price": "1600",
     "rate": 29000.0
+  },
+  {
+    "title": "🌸樂居24H直播代練🌸合法營登👑三轉開放120等、龍騎代練50元⭐包時包等",
+    "server": "菇菇寶貝",
+    "category": "代練",
+    "bucket": "其他",
+    "completed_time": "12-06 07:38",
+    "price": "10000",
+    "rate": null
   }
 ]
