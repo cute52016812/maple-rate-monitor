@@ -1,23 +1,5 @@
 [
   {
-    "title": "轉蛋券*10💙轉蛋券💙轉蛋券轉蛋券轉蛋券轉蛋券轉蛋券轉蛋券轉蛋券轉蛋券轉蛋券",
-    "server": "菇菇寶貝",
-    "category": "商城道具",
-    "bucket": "其他",
-    "completed_time": "11-05 20:05",
-    "price": "360",
-    "rate": null
-  },
-  {
-    "title": "轉蛋券*10💙轉蛋券💙轉蛋券轉蛋券轉蛋券轉蛋券轉蛋券轉蛋券轉蛋券轉蛋券轉蛋券",
-    "server": "菇菇寶貝",
-    "category": "商城道具",
-    "bucket": "其他",
-    "completed_time": "11-05 19:46",
-    "price": "360",
-    "rate": null
-  },
-  {
     "title": "詛咒娃娃紫色角帽交換券",
     "server": "菇菇寶貝",
     "category": "商城道具",
@@ -4497,6 +4479,24 @@
     "bucket": "其他道具",
     "completed_time": "12-08 17:49",
     "price": "800",
+    "rate": null
+  },
+  {
+    "title": "【0等、直登初始號】 直燈號",
+    "server": "菇菇寶貝",
+    "category": "帳號",
+    "bucket": "帳號",
+    "completed_time": "12-09 05:07",
+    "price": "198",
+    "rate": null
+  },
+  {
+    "title": "【30等、法師】 30等法師 直登號",
+    "server": "菇菇寶貝",
+    "category": "帳號",
+    "bucket": "帳號",
+    "completed_time": "12-09 04:50",
+    "price": "470",
     "rate": null
   }
 ]
