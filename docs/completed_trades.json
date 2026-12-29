@@ -1,23 +1,5 @@
 [
   {
-    "title": "270萬楓幣=1000元自賣手打幣【100元=",
-    "server": "菇菇寶貝",
-    "category": "楓幣",
-    "bucket": "遊戲幣",
-    "completed_time": "11-20 20:06",
-    "price": "1000",
-    "rate": 2700.0
-  },
-  {
-    "title": "【30等、法師】 30等不可交易號",
-    "server": "菇菇寶貝",
-    "category": "帳號",
-    "bucket": "帳號",
-    "completed_time": "11-20 19:31",
-    "price": "400",
-    "rate": null
-  },
-  {
     "title": "【神秘商人】 持續更新 /各式序號 帶我走 裁決者 黑夜守護 玩偶之夢 鬼火綿羊",
     "server": "菇菇寶貝",
     "category": "商城道具",
@@ -4498,5 +4480,23 @@
     "completed_time": "12-29 15:24",
     "price": "1300",
     "rate": 38000.0
+  },
+  {
+    "title": "【0等、直登初始號】 直燈號",
+    "server": "菇菇寶貝",
+    "category": "帳號",
+    "bucket": "帳號",
+    "completed_time": "12-29 22:21",
+    "price": "99",
+    "rate": null
+  },
+  {
+    "title": "1500萬楓幣=500元專屬訂單",
+    "server": "菇菇寶貝",
+    "category": "楓幣",
+    "bucket": "遊戲幣",
+    "completed_time": "12-29 20:19",
+    "price": "500",
+    "rate": 30000.0
   }
 ]
